@@ -8,4 +8,6 @@ The files and projects here represent a Macintosh software development workflow 
 
 Otherwise, the sources are all here (in glorious Pascal) for reference. For those running old Macintosh emulators, a number of house files for Glider 4.0 are included here as well.
 
-Enjoy.
+Casady and Greene asked Gregg Bieser to port Glider to Windows. I have never seen the sources for his port. It was faithfully ported however. If you look around the web you should be able to find the binary to download.
+
+The oddest port has to be the port to Nintendo that Brian Parker did. Odd because the Nintendo was already ancient history by the time he did it. There are still developers that enjoy coding for old game systems. A link to a play-through on YouTube is in the sidebar.
