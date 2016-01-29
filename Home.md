@@ -8,7 +8,7 @@ The files and projects here represent a Macintosh software development workflow 
 
 Otherwise, the sources are all here (in glorious Pascal) for reference. For those running old Macintosh emulators, a number of house files for Glider 4.0 are included here as well.
 
-16 colors! The entire palette for Glider is the default 16-color palette on the early color Macintoshs. I made heavy use of dithering to get more shades or green, brown, etc. from that small palette. (And too , it is a little garish in places).
+16 colors! The entire palette for Glider is the default 16-color palette on the early color Macintoshs. I made heavy use of dithering to get more shades or green, brown, etc. from that small palette. (Still, it is a little garish in places).
 
 I laugh when I see some of the rooms. I realized some time ago that the houses/rooms reflected where I was living at the time — what I was doing. Cracked walls, exposed pipes, milk crates as furniture ... that would be the college ghetto where I was living when I wrote the first versions of Glider. Take a look at the latest versions of Glider for Mac OS (and iOS) to see how my tastes have changed (okay, the milk crate stayed in the game for nostalgia but come on, the boom box from Glider PRO is now swapped for a nice tube amp!).
 
