@@ -10,6 +10,8 @@ Otherwise, the sources are all here (in glorious Pascal) for reference. For thos
 
 Casady and Greene asked Gregg Bieser to port Glider to Windows. I have never seen the sources for his port. It was faithfully ported however. If you look around the web you should be able to find the binary to download.
 
+![Glider for Windows](http://www.old-games.com/screenshot/2212-1-glider-for-windows.jpg)
+
 The oddest port has to be the port to Nintendo that Brian Parker did. Odd because the Nintendo was already ancient history by the time he did it. There are still developers that enjoy coding for old game systems. A link to a play-through on YouTube is in the sidebar.
 
 ![Glider for NES](http://www.retrousb.com/images/gliderenemies.jpg)
