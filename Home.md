@@ -14,11 +14,15 @@ I laugh when I see some of the rooms. I realized some time ago that the houses/r
 
 The origins of Glider go back to a little demo-thing I experimented with on the Commodore 64 (of all machines). Using fairly simple graphics, I created a little program in BASIC in which there was just a vent on the floor and a paper glider. You could make the glider move left and right — over the vent it would rise, otherwise it would fall to the floor. As simple as it was there was something amusing about it.
 
-Years later when I got my first Mac Plus and began trying to write games on it, I remembered the little paper airplane demo. Obviously that became the black and white shareware Glider. I did a few other shareware games but Glider seemed to be the most popular. So the B&W shareware version saw 2.0, 3.0...
+My first Mac was a Macintosh Plus— years later when I was in college. Wow, what find memories I have of that machine. (Well, I actually still have it in storage — who knows if it boots.) With the educational discount, the price was about $1000, I believe. I had a student loan, I think, and the computer was a justifiable purchase since I would end up doing all my college papers on it.
 
-I called Casady & Greene, a software publisher based in California, and just asked them if they wanted to publish a future incarnation of Glider. Sure, they said, but it needs to be in color and have a bigger "house". They even comped me my first color Macintosh (a Mac IIsi in case you care) so that I could write it in color. :-)
+Having no idea how to program the Mac, I took an introductory programming class at the university — it happened to be a Pascal class. Furthermore, a professor was selling his copy of Borland Turbo Pascal for the Macintosh (original disks with manual) for like $40 (I saw the ad in the school paper). I remember riding my bike to his place to buy the language disks. When I got them back home and inserted the disks it was like, "Okay, now what? How to do make an app with this thing?"
 
-Casady and Greene asked Gregg Bieser to port Glider to Windows. I have never seen the sources for his port. It was faithfully ported however. If you look around the web you should be able to find the binary to download.
+My first experiments programming were little apps inspired by articles from the "Computer Recreations" column in Scientific American (wow, what a great run that column had). Not long after when I began trying to write games on the Mac, I remembered the little paper airplane demo. Obviously that became the black and white shareware game, Glider. I did a few other shareware games but Glider seemed to be the most popular.
+
+Some years later when I was wrapping up my degree, I called Casady & Greene, a software publisher based in California, and just asked them if they would publish a future incarnation of Glider. Sure, they said, but it needs to be in color and have a bigger "house". They even "comped" me my first color Macintosh (a Mac IIsi) so that I could write it in color.
+
+After Glider was released, Casady and Greene asked Gregg Bieser to port Glider to Windows. I have never seen the sources for his port. It was faithfully ported however. If you look around the web you should be able to find the binary to download.
 
 ![Glider for Windows](http://www.old-games.com/screenshot/2212-1-glider-for-windows.jpg)
 
